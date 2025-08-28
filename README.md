@@ -14,12 +14,7 @@ Fitur
 Instalasi
 Untuk mengatur dan menjalankan `astralune`, ikuti langkah-langkah berikut:
 
-1. *Kloning repositori* (jika Anda belum melakukannya):
-git clone https://github.com/joo-devweb/astralun
-
-cd astralun
-
-3. *Instal dependensi*: `astralune` memerlukan Node.js (versi 20 atau lebih tinggi disarankan). Navigasikan ke direktori proyek dan instal paket yang diperlukan:
+1. *Instal dependensi*: `astralune` memerlukan Node.js (versi 20 atau lebih tinggi disarankan). Navigasikan ke direktori proyek dan instal paket yang diperlukan:
 npm install
 
 Penggunaan
